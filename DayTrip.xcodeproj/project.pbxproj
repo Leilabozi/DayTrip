@@ -6,8 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D45722C330AB8FAE00D1D0AA /* DayTripApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722C230AB8FAE00D1D0AA /* DayTripApp.swift */; };
+		D45722C530AB8FBD00D1D0AA /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722C430AB8FBD00D1D0AA /* Models.swift */; };
+		D45722C730AB8FC000D1D0AA /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722C630AB8FC000D1D0AA /* WelcomeView.swift */; };
+		D45722C930AB8FC400D1D0AA /* MyTripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722C830AB8FC400D1D0AA /* MyTripsView.swift */; };
+		D45722CB30AB8FCE00D1D0AA /* TripOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722CA30AB8FCE00D1D0AA /* TripOverviewView.swift */; };
+		D45722CD30AB8FD200D1D0AA /* StopDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722CC30AB8FD200D1D0AA /* StopDetailsView.swift */; };
+		D45722CF30AB8FD600D1D0AA /* AddStopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722CE30AB8FD600D1D0AA /* AddStopView.swift */; };
+		D45722D130AB8FD900D1D0AA /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722D030AB8FD900D1D0AA /* MapView.swift */; };
+		D45722D330AB8FDC00D1D0AA /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45722D230AB8FDC00D1D0AA /* UIComponents.swift */; };
+		D4598BE730B9C1AE002B4445 /* TripEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4598BE630B9C1AE002B4445 /* TripEditorView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		D45722B430AB8F1400D1D0AA /* DayTrip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DayTrip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D45722C230AB8FAE00D1D0AA /* DayTripApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayTripApp.swift; sourceTree = "<group>"; };
+		D45722C430AB8FBD00D1D0AA /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D45722C630AB8FC000D1D0AA /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		D45722C830AB8FC400D1D0AA /* MyTripsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTripsView.swift; sourceTree = "<group>"; };
+		D45722CA30AB8FCE00D1D0AA /* TripOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripOverviewView.swift; sourceTree = "<group>"; };
+		D45722CC30AB8FD200D1D0AA /* StopDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopDetailsView.swift; sourceTree = "<group>"; };
+		D45722CE30AB8FD600D1D0AA /* AddStopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddStopView.swift; sourceTree = "<group>"; };
+		D45722D030AB8FD900D1D0AA /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		D45722D230AB8FDC00D1D0AA /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		D4598BE630B9C1AE002B4445 /* TripEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripEditorView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +57,16 @@
 			children = (
 				D45722B630AB8F1400D1D0AA /* DayTrip */,
 				D45722B530AB8F1400D1D0AA /* Products */,
+				D45722C230AB8FAE00D1D0AA /* DayTripApp.swift */,
+				D45722C430AB8FBD00D1D0AA /* Models.swift */,
+				D45722C630AB8FC000D1D0AA /* WelcomeView.swift */,
+				D45722C830AB8FC400D1D0AA /* MyTripsView.swift */,
+				D45722CA30AB8FCE00D1D0AA /* TripOverviewView.swift */,
+				D45722CC30AB8FD200D1D0AA /* StopDetailsView.swift */,
+				D45722CE30AB8FD600D1D0AA /* AddStopView.swift */,
+				D45722D030AB8FD900D1D0AA /* MapView.swift */,
+				D45722D230AB8FDC00D1D0AA /* UIComponents.swift */,
+				D4598BE630B9C1AE002B4445 /* TripEditorView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +152,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D45722C730AB8FC000D1D0AA /* WelcomeView.swift in Sources */,
+				D45722D330AB8FDC00D1D0AA /* UIComponents.swift in Sources */,
+				D45722CF30AB8FD600D1D0AA /* AddStopView.swift in Sources */,
+				D45722C330AB8FAE00D1D0AA /* DayTripApp.swift in Sources */,
+				D45722CB30AB8FCE00D1D0AA /* TripOverviewView.swift in Sources */,
+				D45722C930AB8FC400D1D0AA /* MyTripsView.swift in Sources */,
+				D45722D130AB8FD900D1D0AA /* MapView.swift in Sources */,
+				D4598BE730B9C1AE002B4445 /* TripEditorView.swift in Sources */,
+				D45722C530AB8FBD00D1D0AA /* Models.swift in Sources */,
+				D45722CD30AB8FD200D1D0AA /* StopDetailsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +299,7 @@
 				DEVELOPMENT_TEAM = 6CNB7TQMS5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +332,7 @@
 				DEVELOPMENT_TEAM = 6CNB7TQMS5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
