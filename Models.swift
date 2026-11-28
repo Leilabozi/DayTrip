@@ -11,6 +11,7 @@ struct Stop: Identifiable, Hashable {
     var coordinate: CLLocationCoordinate2D
     var imageName: String
     var durationMinutes: Int
+    var note: String?
 
     static func == (lhs: Stop, rhs: Stop) -> Bool {
         lhs.id == rhs.id
@@ -27,7 +28,8 @@ struct Stop: Identifiable, Hashable {
          latitude: Double,
          longitude: Double,
          imageName: String,
-         durationMinutes: Int = 45) {
+         durationMinutes: Int = 45,
+         note: String? = nil) {
         self.id = id
         self.name = name
         self.summary = summary
@@ -35,6 +37,7 @@ struct Stop: Identifiable, Hashable {
         self.coordinate = CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
         self.imageName = imageName
         self.durationMinutes = durationMinutes
+        self.note = note
     }
 }
 

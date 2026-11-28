@@ -87,6 +87,35 @@ struct AddStopView: View {
     var body: some View {
         NavigationStack {
             List {
+                // Header title and search field akin to mock
+                Section {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Add Stop")
+                            .font(.largeTitle).bold()
+                        TextField("Search for a place", text: $query)
+                            .textFieldStyle(.roundedBorder)
+                            .submitLabel(.search)
+                            .onSubmit { performLocalSearch() }
+                    }
+                    .listRowInsets(EdgeInsets(top: 12, leading: 16, bottom: 4, trailing: 16))
+                }
+
+                // Optional photo picker placeholder
+                Section {
+                    Button {
+                        // Hook up to PhotosPicker later
+                    } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "photo.on.rectangle")
+                                .font(.title3)
+                                .foregroundStyle(.secondary)
+                            Text("Add Photo (optional)")
+                            Spacer()
+                        }
+                    }
+                }
+
+                // Apple Maps Results when searching
                 if !query.isEmpty {
                     Section("Apple Maps results") {
                         if isSearchingLocal {
@@ -95,9 +124,7 @@ struct AddStopView: View {
                         ForEach(identifiableLocalResults) { wrapped in
                             let item = wrapped.item
                             Button {
-                                if let coord = item.placemark.location?.coordinate {
-                                    region.center = coord
-                                }
+                                if let coord = item.placemark.location?.coordinate { region.center = coord }
                                 if let name = item.name { query = name }
                             } label: {
                                 VStack(alignment: .leading, spacing: 4) {
@@ -114,7 +141,9 @@ struct AddStopView: View {
                     }
                 }
 
+                // Curated list styled as selection
                 Section("Curated stops") {
+                    Toggle("Filter by visible map", isOn: $filterByVisibleMap)
                     ForEach(filtered) { stop in
                         Button {
                             onAdd(stop)
@@ -124,22 +153,36 @@ struct AddStopView: View {
                         }
                     }
                 }
-            }
-            .searchable(text: $query, prompt: "Search Buenos Aires stops")
-            .onChange(of: query) { oldValue, newValue in
-                // Debounce slightly by dispatching after a short delay
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
-                    performLocalSearch()
+
+                // Form-like fields (preview/edit scaffolding)
+                Section("Details") {
+                    TextField("Name", text: .constant(""))
+                    HStack {
+                        Text("Category")
+                        Spacer()
+                        Text("Cafe").foregroundStyle(.secondary)
+                    }
+                    DatePicker("Date", selection: .constant(Date()), displayedComponents: .date)
+                    HStack {
+                        Text("Duration")
+                        Spacer()
+                        Text("1 hour").foregroundStyle(.secondary)
+                    }
                 }
+
+                Section("Notes") {
+                    TextEditor(text: .constant(""))
+                        .frame(minHeight: 100)
+                }
+            }
+            .onChange(of: query) { oldValue, newValue in
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) { performLocalSearch() }
             }
             .task { performLocalSearch() }
             .navigationTitle("Add Stop")
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    Button("Cancel") { dismiss() }
-                }
+                ToolbarItem(placement: .topBarLeading) { Button("Cancel") { dismiss() } }
             }
         }
     }
 }
-
